@@ -3,5 +3,5 @@ package main
 import "fmt"
 
 func main() {
-    fmt.Println(IterativeFactorial(4))
+    fmt.Println(IterativePower(4, 3))
 }
